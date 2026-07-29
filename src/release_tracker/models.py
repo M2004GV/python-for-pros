@@ -32,6 +32,7 @@ class Project(ProjectBase, table=True):
         sa_column=Column(DateTime(timezone=True), nullable=False),
     )
 
+
 class ProjectCreate(ProjectBase):
     pass
 

@@ -1,7 +1,7 @@
 [project]
 name = "release-tracker"
 version = "0.1.0"
-description = "Add your description here"
+description = "A release tracking application to track Projects and Tasks"
 readme = "README.md"
 authors = [
     { name = "Mateus Garcia de Souza Vieira", email = "garciamateus285@gmail.com" }
@@ -14,6 +14,10 @@ dependencies = [
     "pydantic-settings>=2.14.2",
     "sqlmodel>=0.0.39",
 ]
+
+[tool.uv.build-backend]
+module-name = "release_tracker"
+module-root = "src"
 
 [tool.fastapi]
 entrypoint = "release_tracker.main:app"
